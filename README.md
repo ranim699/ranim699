@@ -1,30 +1,30 @@
-# 👋 Ranim
+# 👋 Hi, I'm Ranim
 
-## 🎓 Über mich
+## 🎓 About Me
 
-Studentin der **Wirtschaftsinformatik** an der Fachhochschule Dortmund mit starkem Interesse an der Verknüpfung von betriebswirtschaftlichen Prozessen und modernen IT-Systemen.
+I am a **Business Information Systems (Wirtschaftsinformatik)** student at the University of Applied Sciences and Arts Dortmund (FH Dortmund), with a strong interest in bridging the gap between business processes and modern IT systems.
 
-### Kernkompetenzen
-- 💻 Softwareentwicklung & Programmierung (Java)
-- 📊 Datenbanken & Datenanalyse
-- ⚙️ Geschäftsprozessmanagement & Softwaretechnik
-- 📈 Betriebswirtschaftliche Grundlagen (BWL, Rechnungswesen)
-- 🌐 Web-Technologien & IT-Infrastruktur
+### Core Competencies
+- 💻 Software Development & Programming (Java)
+- 📊 Databases & Data Analysis
+- ⚙️ Business Process Management & Software Engineering
+- 📈 Business Administration Fundamentals (Accounting, Management)
+- 🌐 Web Technologies & IT Infrastructure
 
 ---
 
-## 💻 Technische Expertise
+## 💻 Technical Expertise
 
-### Programmierprachen & Web
-- **Java** (Objektorientierte Programmierung, APIs)
-- **HTML, CSS, JavaScript** (Web-Technologien)
+### Programming Languages & Web
+- **Java** (Object-Oriented Programming, APIs)
+- **HTML, CSS, JavaScript** (Web Technologies)
 
-### Datenbanken & Tools
+### Databases & Tools
 - **SQL** (Data Definition, Manipulation & Retrieval Language)
-- **Git** (Versionsverwaltung)
-  
+- **Git** (Version Control)
+
 ---
 
-## 📫 Kontakt
+## 📫 Contact
 
-Ich freue mich immer über den Austausch zu spannenden Themen rund um Softwareentwicklung und Wirtschaftsinformatik.
+I am always looking forward to exchanging ideas and connecting on topics related to software development and business informatics. Feel free to reach out!
