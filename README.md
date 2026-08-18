@@ -1,4 +1,4 @@
-# 👋 Ranim [Studien-Profil]
+# 👋 Ranim
 
 ## 🎓 Über mich
 
@@ -22,17 +22,7 @@ Studentin der **Wirtschaftsinformatik** an der Fachhochschule Dortmund mit stark
 ### Datenbanken & Tools
 - **SQL** (Data Definition, Manipulation & Retrieval Language)
 - **Git** (Versionsverwaltung)
-
----
-
-## 🚀 Wichtige Module & Studieninhalte
-
-* **Einführung in die Programmierung:** Objektorientierte Prinzipien in Java und Grundlagen von Rechnersystemen
-* **Datenbanken 1:** Relationale Datenmodelle, SQL-Abfragen und Transaktionskonzepte
-* **Softwaretechnik 1 & 2:** Anforderungsanalyse, UML-Modellierung und Softwarearchitektur
-* **Programmierkurs:** Vertiefung in Java, Datenstrukturen (Collections), Exceptions und JavaFX
-* **Allgemeine BWL / Unternehmensführung:** Konstitutive Entscheidungen, Wertkettenmodell nach Porter und Unternehmensplanung
-
+  
 ---
 
 ## 📫 Kontakt
