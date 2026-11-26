@@ -35,6 +35,28 @@ and enjoy turning real business requirements into working software and clean dat
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
+
+
+## 📌 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/RANIM-USERNAME/Lagerverwaltung-Java-SQL">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RANIM-USERNAME&repo=Lagerverwaltung-Java-SQL&theme=dark" alt="Lagerverwaltung Java SQL" />
+</a>
+<a href="https://github.com/RANIM-USERNAME/Notenrechner-JavaScript">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RANIM-USERNAME&repo=Notenrechner-JavaScript&theme=dark" alt="Notenrechner JavaScript" />
+</a>
+<a href="https://github.com/RANIM-USERNAME/Rezept-Website-HTML-CSS">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RANIM-USERNAME&repo=Rezept-Website-HTML-CSS&theme=dark" alt="Rezept Website" />
+</a>
+<a href="https://github.com/RANIM-USERNAME/Portfolio-Website-React">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RANIM-USERNAME&repo=Portfolio-Website-React&theme=dark" alt="Portfolio Website React" />
+</a>
+
+
+</div>
+
 ## 📊 GitHub stats
 
 <div align="center">
