@@ -1,0 +1,22 @@
+# Optional: zeigt Coding-Zeiten (WakaTime) im README.
+# Aktivieren: 1) WakaTime-Konto anlegen, 2) API-Key als Secret WAKATIME_API_KEY speichern,
+# 3) im README den Block <!--START_SECTION:waka--> ... <!--END_SECTION:waka--> einfügen,
+# 4) die schedule-Zeilen unten einkommentieren.
+name: Waka Readme
+
+on:
+  # schedule:
+  #   - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-readme:
+    name: Update Readme with WakaTime
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
