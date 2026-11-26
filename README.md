@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile/banner.svg" alt="Ranim Mezouel – Business Information Systems Student" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,100:2F81F7&height=170&section=header&text=Ranim%20Mezouel&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Business%20Information%20Systems%20Student%20%C2%B7%20FH%20Dortmund&descSize=18&descAlignY=60" alt="Ranim Mezouel" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ranim_Mezouel-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranim-mezouel-442633388/)
 [![Email](https://img.shields.io/badge/Email-mezouelranime14@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mezouelranime14@gmail.com)
@@ -14,13 +14,13 @@ Business Information Systems (*Wirtschaftsinformatik*) student at the
 
 ## 🎯 What I do
 
-| | |
+| Focus | Topics |
 |---|---|
 | 💻 **Software Development** | Object-oriented design, layered architecture, design patterns, unit testing |
 | 🗄️ **Data & Databases** | Relational modeling, SQL (DDL, DML, stored procedures), data analysis |
-| 🤖 **Machine Learning** | Data preparation, regression models, evaluation with R², RMSE and cross-validation |
+| 🤖 **Machine Learning** | Data preparation, regression models, model evaluation |
 | 🌐 **Web Development** | Responsive front ends, server-side logic, accessibility |
-| ⚙️ **Business & Processes** | Process management, requirements analysis, accounting, management |
+| ⚙️ **Business & Processes** | Process management, requirements analysis, accounting |
 
 ## 🛠 Tech stack
 
@@ -31,7 +31,7 @@ Business Information Systems (*Wirtschaftsinformatik*) student at the
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 
 **Frameworks & libraries**
 ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
@@ -53,18 +53,18 @@ Business Information Systems (*Wirtschaftsinformatik*) student at the
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
 
-## 📌 Projects
+## 📌 Featured projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Inventory Management**](https://github.com/ranim699/Lagerverwaltung-Java-SQL) | Desktop app for products, stock and catalogs with DAO pattern, Oracle or XML storage and 85 JUnit tests | `Java` `Swing` `SQL` `JDBC` |
-| [**Grade Calculator**](https://github.com/ranim699/Notenrechner-JavaScrip) | Weighted grade average for the FH Dortmund Business Information Systems degree (German 1.0–5.0 scale, credit points, target grade) | `JavaScript` `Node.js` `Express` |
-| [**House Price Prediction**](https://github.com/ranim699/Hauspreis-Vorhersage-Python-ML) | ML pipeline that trains and compares six regression models | `Python` `pandas` `scikit-learn` |
-| [**Online Shop**](https://github.com/ranim699/Online-Shop-PHP-MySQL) | Web shop with catalog, cart, checkout and admin dashboard | `PHP` `MySQL` `jQuery` |
-| [**SEO Analyzer**](https://github.com/ranim699/SEO-Analyse-Tool-Python) | Checks a website for SEO factors and previews it on Google and social media | `Python` `Tkinter` `BeautifulSoup` |
-| [**Recipe Corner**](https://github.com/ranim699/Rezept-Website-HTML-CSS) | Responsive recipe site with search, filters and a servings calculator | `HTML` `CSS` `JavaScript` |
-| [**Portfolio Website**](https://github.com/ranim699/Portfolio-Website-React) | One-page portfolio built from React components | `React` `CSS` |
-| [**Image Downloader**](https://github.com/ranim699/Bilder-Downloader-Python) | Finds all images on a web page and downloads the selected ones | `Python` `Tkinter` `requests` |
+<div align="center">
+
+<a href="https://github.com/ranim699/Lagerverwaltung-Java-SQL"><img src="./profile/pin-Lagerverwaltung-Java-SQL.svg" alt="Inventory Management" /></a>
+<a href="https://github.com/ranim699/Notenrechner-JavaScrip"><img src="./profile/pin-Notenrechner-JavaScrip.svg" alt="Grade Calculator" /></a>
+<a href="https://github.com/ranim699/Hauspreis-Vorhersage-Python-ML"><img src="./profile/pin-Hauspreis-Vorhersage-Python-ML.svg" alt="House Price Prediction" /></a>
+<a href="https://github.com/ranim699/Online-Shop-PHP-MySQL"><img src="./profile/pin-Online-Shop-PHP-MySQL.svg" alt="Online Shop" /></a>
+<a href="https://github.com/ranim699/SEO-Analyse-Tool-Python"><img src="./profile/pin-SEO-Analyse-Tool-Python.svg" alt="SEO Analyzer" /></a>
+<a href="https://github.com/ranim699/Rezept-Website-HTML-CSS"><img src="./profile/pin-Rezept-Website-HTML-CSS.svg" alt="Recipe Corner" /></a>
+
+</div>
 
 ## 📊 GitHub stats
 
@@ -82,6 +82,6 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/ranim-mez
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2433,100:2f81f7&height=90&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,100:2F81F7&height=90&section=footer" alt="" />
 
 </div>

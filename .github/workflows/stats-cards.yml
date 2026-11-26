@@ -27,12 +27,14 @@ jobs:
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      # less/scss come only from a bundled icon font in the online shop, so they are hidden.
+      # CSS/LESS/SCSS come almost entirely from bundled Bootstrap and Font Awesome files in
+      # the online shop (Hack is misdetected PHP), so they are hidden. count_weight ranks
+      # languages by how many repos use them instead of raw bytes.
       - name: Top languages card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&theme=dark&layout=compact&langs_count=8&hide=less,scss
+          options: username=${{ github.repository_owner }}&theme=dark&layout=compact&langs_count=8&hide=css,less,scss,hack&size_weight=0.3&count_weight=0.7
           path: profile/top-langs.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
