@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,100:2F81F7&height=170&section=header&text=Ranim%20Mezouel&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Business%20Information%20Systems%20Student%20%C2%B7%20FH%20Dortmund&descSize=18&descAlignY=60" alt="Ranim Mezouel" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A2511,100:A0612B&height=170&section=header&text=Ranim%20Mezouel&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Business%20Information%20Systems%20Student%20%C2%B7%20FH%20Dortmund&descSize=18&descAlignY=60" alt="Ranim Mezouel" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ranim_Mezouel-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranim-mezouel-442633388/)
 [![Email](https://img.shields.io/badge/Email-mezouelranime14@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mezouelranime14@gmail.com)
@@ -82,6 +82,6 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/ranim-mez
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,100:2F81F7&height=90&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A2511,100:A0612B&height=90&section=footer" alt="" />
 
 </div>
