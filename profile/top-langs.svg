@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="165" viewBox="0 0 495 165" role="img" aria-label="Top languages">
   <rect x="0.5" y="0.5" width="494" height="164" rx="4.5" fill="#0d1117" stroke="#30363d"/>
   <text x="25" y="35" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="18" font-weight="600" fill="#58a6ff">Top languages</text>
-  <text x="25" y="88" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="13" fill="#8b949e">Wird beim ersten Lauf des Workflows "Stats Cards"</text>
-  <text x="25" y="108" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="13" fill="#8b949e">automatisch durch die echte Karte ersetzt.</text>
+  <text x="25" y="88" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="13" fill="#8b949e">Replaced automatically on the first run</text>
+  <text x="25" y="108" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="13" fill="#8b949e">of the "Stats Cards" workflow.</text>
 </svg>
